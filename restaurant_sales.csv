@@ -1,0 +1,21 @@
+Order_ID,Date,Time,Customer_Name,Food_Item,Category,Quantity,Price,Payment_Method
+1001,2026-01-01,12:15,Amit,Pizza,Fast Food,2,250,UPI
+1002,2026-01-01,13:20,Priya,Burger,Fast Food,1,150,Cash
+1003,2026-01-01,14:10,Rahul,Pasta,Italian,2,220,Card
+1004,2026-01-02,12:45,Neha,Sandwich,Snacks,3,120,UPI
+1005,2026-01-02,18:30,Rohit,Pizza,Fast Food,1,250,Card
+1006,2026-01-03,19:15,Anjali,Fried Rice,Chinese,2,180,Cash
+1007,2026-01-03,20:00,Karan,Noodles,Chinese,1,160,UPI
+1008,2026-01-04,13:10,Pooja,Dosa,South Indian,2,100,UPI
+1009,2026-01-04,14:20,Vikram,Paneer Tikka,Starter,1,280,Card
+1010,2026-01-05,19:40,Simran,Pizza,Fast Food,3,250,Cash
+1011,2026-01-05,20:30,Ramesh,Burger,Fast Food,2,150,UPI
+1012,2026-01-06,13:00,Sneha,Pasta,Italian,1,220,Card
+1013,2026-01-06,18:45,Arjun,Fried Rice,Chinese,2,180,Cash
+1014,2026-01-07,19:30,Meera,Noodles,Chinese,3,160,UPI
+1015,2026-01-07,20:15,Ajay,Dosa,South Indian,2,100,Card
+1016,2026-01-08,12:30,Riya,Sandwich,Snacks,1,120,Cash
+1017,2026-01-08,14:00,Deepak,Paneer Tikka,Starter,2,280,UPI
+1018,2026-01-09,19:10,Kavita,Pizza,Fast Food,2,250,Card
+1019,2026-01-09,20:20,Nitin,Burger,Fast Food,1,150,UPI
+1020,2026-01-10,18:50,Anita,Pasta,Italian,2,220,Cash
